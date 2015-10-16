@@ -1,1 +1,1 @@
-Loading... Please wait <img src="https://dl.dropboxusercontent.com/s/y3wdptdc6gy2tcb/ajax-loader.gif" />
+######Loading... Please wait <img src="https://dl.dropboxusercontent.com/s/imja94cdu290sbt/712.GIF" width="24" align=center />
