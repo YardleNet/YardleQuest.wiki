@@ -1,1 +1,1 @@
-[<kbd>CTRL</kbd><kbd>Alt</kbd><kbd>Del</kbd>](https://www.youtube.com/watch?v=gkTb9GP9lVI)
+<center>[<kbd>CTRL</kbd><kbd>Alt</kbd><kbd>Del</kbd>](https://www.youtube.com/watch?v=gkTb9GP9lVI)</center>
