@@ -1,6 +1,6 @@
 # Game Guide
 
-<p>Hello World! Lets lorem ipsum this shit up, dolor sit amet, consectetur adipiscing elit. Nunc interdum neque et sem placerat tempus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Interdum et malesuada fames ac ante ipsum primis in faucibus. Suspendisse dignissim, tortor et congue placerat, tellus risus rutrum nisi, accumsan tempor magna felis sit amet nibh. Sed vel ex aliquam, consequat sapien nec, pulvinar leo. Mauris id molestie enim. Phasellus in fringilla dolor, non auctor quam. Maecenas quam dui, commodo sit amet gravida eget, ullamcorper sit amet enim.
+<p>Yardle is a game that seeks to reinvent lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam rhoncus ornare nisi, at fringilla ex aliquet aliquam. Fusce id mi ullamcorper, luctus libero vitae, tincidunt massa. Quisque gravida pretium quam eget tincidunt. Nam augue ligula, porta id augue vel, elementum euismod nibh. Ut dapibus tempor libero, id posuere ligula sodales non. Maecenas at arcu sit amet lorem pretium condimentum sit amet id sed.
 </p>
 <h3>
 Keyboard Controls
