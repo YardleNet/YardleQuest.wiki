@@ -1,4 +1,4 @@
-# Yardle Quest Game Guide
+# Game Guide
 <br>
 <p>Hello World! Lets lorem ipsum this shit up, dolor sit amet, consectetur adipiscing elit. Nunc interdum neque et sem placerat tempus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Interdum et malesuada fames ac ante ipsum primis in faucibus. Suspendisse dignissim, tortor et congue placerat, tellus risus rutrum nisi, accumsan tempor magna felis sit amet nibh. Sed vel ex aliquam, consequat sapien nec, pulvinar leo. Mauris id molestie enim. Phasellus in fringilla dolor, non auctor quam. Maecenas quam dui, commodo sit amet gravida eget, ullamcorper sit amet enim.
 </p>
