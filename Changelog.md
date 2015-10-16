@@ -1,6 +1,5 @@
 #iChangelog
-## Welcome to the land of bullet points
-
+<br>
 ## Yardle Quest v.0.1
 
 <ul>
