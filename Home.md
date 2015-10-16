@@ -10,7 +10,7 @@
 </table>
 
 <h1>Story</h1>
-<p>Yardle is a game that seeks to reinvent lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam rhoncus ornare nisi, at fringilla ex aliquet aliquam. Fusce id mi ullamcorper, luctus libero vitae, tincidunt massa. Quisque gravida pretium quam eget tincidunt. Nam augue ligula, porta id augue vel, elementum euismod nibh. Ut dapibus tempor libero, id posuere ligula sodales non. Maecenas at arcu sit amet lorem pretium condimentum sit amet id sed.
+<p>Yardle Quest is a game that seeks to reinvent lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam rhoncus ornare nisi, at fringilla ex aliquet aliquam. Fusce id mi ullamcorper, luctus libero vitae, tincidunt massa. Quisque gravida pretium quam eget tincidunt. Nam augue ligula, porta id augue vel, elementum euismod nibh. Ut dapibus tempor libero, id posuere ligula sodales non. Maecenas at arcu sit amet lorem pretium condimentum sit amet id sed.
 </p>
 <h3>
 Keyboard Controls
