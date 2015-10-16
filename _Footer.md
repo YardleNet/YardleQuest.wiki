@@ -1,1 +1,1 @@
-######Loading... Please wait <img src="https://dl.dropboxusercontent.com/s/imja94cdu290sbt/712.GIF" width="24" align=right />
+######Loading... Please wait<img src="https://dl.dropboxusercontent.com/s/imja94cdu290sbt/712.GIF" width="24" align=right />
