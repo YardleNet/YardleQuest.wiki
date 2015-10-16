@@ -1,5 +1,13 @@
 #iChangelog
-<br>
+<h5> Index</h5>
+<table>
+<tr>
+<td>
+<a href="https://github.com/YardleNet/YardleQuest/wiki">Home</a><br>
+<a href="https://github.com/YardleNet/YardleQuest/wiki/Changelog">Changelog</a><br>
+<a href="http://www.theuselessweb.com/">I'm Feeling Lucky</a>
+</td>
+</table>
 ## Yardle Quest v.0.1
 
 <ul>
