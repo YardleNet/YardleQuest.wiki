@@ -1,7 +1,7 @@
 #iChangelog
 ### Index
 [Home](https://github.com/YardleNet/YardleQuest/wiki)<br>
-[Changelog](https://www.facebook.com/?_rdr=p)
+**[Changelog](https://github.com/YardleNet/YardleQuest/wiki/Changelog)**
 ## Yardle Quest v.0.1
 
 <ul>
